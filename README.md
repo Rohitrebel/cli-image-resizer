@@ -63,4 +63,4 @@ resized_files/
 
 ## Output
 
-Example outputs lister in resized_files folder
+Example Outputs listed in resized_files folder
