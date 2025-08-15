@@ -60,3 +60,7 @@ resized_files/
 
 - If invalid dimensions are entered, the script prompts with an error message.
 - If an image cannot be processed, the error is displayed without stopping the script.
+
+## Output
+
+Example outputs lister in resized_files folder
